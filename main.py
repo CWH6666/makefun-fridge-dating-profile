@@ -25,7 +25,7 @@ def main() -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "entry.txt").write_text(ENTRY + "\n", encoding="utf-8")
     print(ENTRY)
-    print(f"({len(ENTRY)} chars, limit {LIMIT}, the fridge keeps his secrets cold)")
+    print(f"({len(ENTRY)} chars, limit {LIMIT}, cold storage, warm lies)")
 
 
 if __name__ == "__main__":
